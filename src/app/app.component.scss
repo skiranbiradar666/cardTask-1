@@ -1,0 +1,36 @@
+
+.postCard {
+    // height : 40px;
+    display :block;
+    overflow : hidden;
+    text-overflow : ellipsis;
+    white-space : nowrap;
+
+}
+.img-wrapper {
+  height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.img-wrapper img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+
+.postCard h2{
+
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.postCard .cardDesc{
+
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
