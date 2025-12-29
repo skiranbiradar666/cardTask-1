@@ -1,5 +1,37 @@
 
+<h1 class="bg-info text-center">{{title}}</h1>
+<div class="container">
+  <div class="row">
+    <div *ngFor="let c of productArr; let i = index;" class="col-md-4 mb-4">
+      <mat-card class="example-card postCard h-100 mat-elevation-z5">
+        <mat-card-header>
+          <div mat-card-avatar class="example-header-image"></div>
+          <mat-card-title>{{c.title}}</mat-card-title>
+          <mat-card-subtitle>Price:${{c.price}}</mat-card-subtitle>
+        </mat-card-header>
+        <img
+          mat-card-image
+          [src]="c.images[0]"
+          alt="cars"
+        />
+        <mat-card-content>
+          <p class="cards">
+            {{c.description}}
+          </p>
+         
+          <h4> Duration : {{c.duration}}  | rating : {{c.rating}} </h4>
+        </mat-card-content>
+        <mat-card-actions class="d-flex justify-content-between">
+          <button mat-raised-button color="primary">Book Now</button>
+          <button mat-raised-button color="accent">Get Advice</button>
+        </mat-card-actions>
+      </mat-card>
+    </div>
+  </div>
+</div>
 
+
+<h1 class="bg-info text-center">{{title}}</h1>
 <div class="container">
   <div class="row">
     <div *ngFor="let p of postArr" class="col-md-4 mb-4">
@@ -7,11 +39,7 @@
         <mat-card class="example-card h-100 postCard">
 
           <h2>{{p.title}}</h2>
-          <!-- <mat-card-header>
-           
-            <mat-card-title class="cardTitle">{{p.title}}</mat-card-title>
-          
-          </mat-card-header> -->
+         
           <div class="img-wrapper">
             <img [src]="p.image" alt="{{ p.title }}">
           </div>

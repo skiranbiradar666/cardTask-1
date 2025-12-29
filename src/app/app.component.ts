@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
-import { postsData } from './shared/const/post';
-import { Ipost, Iposts } from './shared/model/post';
+import { postsData, products } from './shared/const/post';
+import { Ipost, Iposts, Iproduct } from './shared/model/post';
 
 @Component({
   selector: 'app-root',
@@ -8,7 +8,9 @@ import { Ipost, Iposts } from './shared/model/post';
   styleUrls: ['./app.component.scss']
 })
 export class AppComponent {
-  title = 'cardTask-1';
+  title = 'Product Cards';
 
   postArr : Array<Iposts> = postsData
+
+  productArr : Array<Iproduct> = products
 }
